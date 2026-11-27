@@ -26,7 +26,7 @@ Currently building **agentic AI-powered SaaS platforms** at AriveGuru.
 ## About
 
 - **3+** Years Experience
-- **133+** Projects Built
+- **132+** Projects Built
 - **3+** Cloud Platforms
 
 ## Skills & Technologies
