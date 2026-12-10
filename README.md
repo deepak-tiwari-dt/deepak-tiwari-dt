@@ -131,31 +131,19 @@ A multi-tenant education platform designed to connect students, teachers, parent
 
 **Tech Stack:** React, Node.js, TypeScript, MongoDB, Cloud Infrastructure.
 
-### 03. RHIA Connect — AI-Powered Platform
-
-An AI-driven application incorporating intelligent chat, voice interactions, and gesture-based interfaces to deliver engaging user experiences.
-
-**Tech Stack:** React, TypeScript, Node.js, AI Integration.
-
-### 04. Freshot — Mobile-First Food Application
-
-A responsive food application focused on seamless browsing, optimized mobile experiences, and intuitive user interactions.
-
-**Tech Stack:** React, JavaScript, TypeScript, Firebase.
-
-### 05. Cloud-Native Full Stack Application
+### 03. Cloud-Native Full Stack Application
 
 A scalable web application featuring authentication, real-time updates, Firebase integration, and a responsive frontend architecture.
 
 **Tech Stack:** React, Firebase, Redux, Tailwind CSS.
 
-### 06. RESTful API Platform
+### 04. RESTful API Platform
 
 A backend application featuring structured REST APIs, authentication, request validation, database integration, and performance optimization.
 
 **Tech Stack:** Node.js, Express.js, PostgreSQL, Docker.
 
-### 07. E-Commerce Analytics Dashboard
+### 05. E-Commerce Analytics Dashboard
 
 An administrative dashboard featuring inventory management, order tracking, data visualization, and business analytics.
 
