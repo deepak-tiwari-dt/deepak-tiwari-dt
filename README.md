@@ -209,5 +209,3 @@ An administrative dashboard featuring inventory management, order tracking, data
 <p align="center">
   ⭐ From <a href="https://github.com/deepak-tiwari-dt">Deepak Tiwari</a> — Building the future, one commit at a time.
 </p>
-
-If the stats cards still don’t load, their hosting services may be temporarily unavailable or rate-limiting requests. The README image markup can be correct even when a third-party stats service is down.
