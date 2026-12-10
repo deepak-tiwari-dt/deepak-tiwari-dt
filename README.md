@@ -1,4 +1,3 @@
-````markdown name=README.md
 # Hi, I'm Deepak Tiwari 👋
 
 ### Full Stack Engineer | AI Engineer | React.js | Node.js | Python | TypeScript | AWS
@@ -229,4 +228,3 @@ An administrative dashboard featuring inventory management, order tracking, data
 <p align="center">
   ⭐ From <a href="https://github.com/deepak-tiwari-dt">Deepak Tiwari</a> — Building the future, one commit at a time.
 </p>
-````
