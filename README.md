@@ -154,18 +154,7 @@ An administrative dashboard featuring inventory management, order tracking, data
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=deepak-tiwari-dt&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="Deepak's GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepak-tiwari-dt&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
   <img width="65%" src="https://streak-stats.demolab.com?user=deepak-tiwari-dt&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deepak-tiwari-dt&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 ### 🐍 Contribution Snake
