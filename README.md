@@ -25,7 +25,7 @@ Currently building **agentic AI-powered SaaS platforms at AriveGuru**, focusing 
 - 💼 Full Stack Engineer at AriveGuru Technology Solutions
 - 📍 Bangalore, Karnataka, India
 - 🚀 3+ Years of Software Development Experience
-- 🛠️ 133+ Projects Built
+- 🛠️ 134+ Projects Built
 - ☁️ Experience Across 3+ Cloud Platforms
 - 🤖 Interested in Agentic AI, RAG, LLMs, and AI-powered SaaS
 - 🌱 Exploring advanced system design, distributed architectures, and AI agents
